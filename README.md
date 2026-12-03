@@ -18,12 +18,12 @@ Corre en tu PC. No se despliega en Vercel porque el render de video necesita FFm
 ## Requisitos
 
 - Node.js 20 o superior
-- Clave de la API de Anthropic: https://console.anthropic.com/
+- Clave de OpenAI para dividir escenas y generar prompts, o clave de Anthropic si eliges Claude en `.env.local`. Estas funciones requieren saldo y acceso al modelo.
 - Clave gratuita de Pixabay: https://pixabay.com/api/docs/ (inicia sesión y aparece en esa página)
 - Opcional: clave de Pexels (la emisión de claves nuevas está pausada desde oct 2026)
 - FFmpeg **no hace falta instalarlo**: viene con `npm install` (paquete `ffmpeg-static`).
 
-## Instalación (Windows, PowerShell)
+## IA con OpenAI\n\nEn `.env.local`, configura `AI_PROVIDER=openai` y `OPENAI_API_KEY` con tu clave. Opcionalmente cambia `OPENAI_MODEL`. Nunca subas `.env.local` ni compartas la clave. Para usar Claude, cambia `AI_PROVIDER=anthropic` y configura `ANTHROPIC_API_KEY`. El servicio debe reiniciarse tras cambiar las variables. Esta integración divide guiones y crea prompts; no genera imágenes, voz ni guiones completos automáticamente.\n\n## Instalación (Windows, PowerShell)
 
 ```powershell
 cd estudio-latitud
